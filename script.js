@@ -17,7 +17,7 @@ const PROJECTS_DATA = [
     title: 'NusantaraStyle — Toko Fashion Online',
     category: 'Landing Page',
     year: '2026',
-    image: 'assets/images/project-1.jpg',
+    image: 'project-1.jpg',
     shortDesc: 'Website katalog dan etalase toko fashion lokal dengan filter produk serta keranjang belanja interaktif.',
     fullDesc: 'Proyek e-commerce front-end untuk UMKM fashion lokal. Dilengkapi filter kategori pakaian, pencarian produk real-time, galeri detail produk, dan simulasi keranjang belanja menggunakan React.js serta Tailwind CSS.',
     tech: ['HTML5', 'CSS3', 'React.js', 'Tailwind CSS']
@@ -27,7 +27,7 @@ const PROJECTS_DATA = [
     title: 'KasirKu — Aplikasi POS & Inventaris',
     category: 'Web App',
     year: '2026',
-    image: 'assets/images/project-2.jpg',
+    image: 'project-2.jpg',
     shortDesc: 'Aplikasi kasir berbasis web untuk pencatatan transaksi harian dan pemantauan stok barang otomatis.',
     fullDesc: 'Aplikasi Point of Sale (POS) full-stack untuk usaha ritel kecil. Fitur mencakup penambahan item ke struk, perhitungan total dan kembalian otomatis, serta sinkronisasi stok barang berbasis MERN Stack.',
     tech: ['MERN Stack', 'React.js', 'Node.js', 'MongoDB']
@@ -37,7 +37,7 @@ const PROJECTS_DATA = [
     title: 'SiAkad — Dashboard Akademik Mahasiswa',
     category: 'Dashboard',
     year: '2025',
-    image: 'assets/images/project-3.jpg',
+    image: 'project-3.jpg',
     shortDesc: 'Portal informasi akademik untuk memantau jadwal kuliah, progres SKS, dan rekap nilai per semester.',
     fullDesc: 'Antarmuka dashboard akademik yang dirancang agar mahasiswa mudah melihat IPK, jadwal mingguan, dan daftar tenggat tugas kuliah dalam satu tampilan responsif dengan dukungan mode gelap.',
     tech: ['HTML5', 'Tailwind CSS', 'React.js']
@@ -47,7 +47,7 @@ const PROJECTS_DATA = [
     title: 'Kopi Senja — Company Profile Kafe',
     category: 'Landing Page',
     year: '2025',
-    image: 'assets/images/project-4.jpg',
+    image: 'project-4.jpg',
     shortDesc: 'Website profil kedai kopi artisan dengan daftar menu interaktif, galeri ruangan, dan reservasi meja.',
     fullDesc: 'Landing page responsif untuk bisnis kedai kopi lokal. Menampilkan cerita merek, tab kategori menu minuman & pastry, jam operasional, serta formulir reservasi tempat yang tervalidasi.',
     tech: ['HTML5', 'CSS3', 'JavaScript']
@@ -57,7 +57,7 @@ const PROJECTS_DATA = [
     title: 'TugasFlow — Kanban Board Kuliah',
     category: 'Web App',
     year: '2026',
-    image: 'assets/images/project-5.jpg',
+    image: 'project-5.jpg',
     shortDesc: 'Aplikasi manajemen tugas kuliah bergaya papan Kanban dengan status To Do, In Progress, dan Selesai.',
     fullDesc: 'Alat bantu produktivitas mahasiswa untuk melacak tugas praktikum dan proyek kelompok. Pengguna dapat menambah tugas baru, memindahkan status antar kolom, dan menyimpan data secara real-time.',
     tech: ['MERN Stack', 'Express.js', 'React.js', 'Tailwind CSS']
